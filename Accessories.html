@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessories</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+    <style>
+        /* RESET */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(to bottom, #4a698994, #6b89d076);
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: linear-gradient(90deg, #0f172a, #1e3a8a);
+        }
+
+
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 24px;
+        }
+
+        .nav-link {
+            color: white !important;
+        }
+
+        .nav-link:hover {
+            color: #ffd700 !important;
+        }
+
+        /* DROPDOWN */
+        .nav-item.dropdown {
+            position: relative;
+        }
+
+        .my-dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: white;
+            list-style: none;
+            min-width: 180px;
+            padding: 0;
+            margin: 0;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            z-index: 999;
+        }
+
+        .my-dropdown-menu li a {
+            display: block;
+            padding: 12px;
+            text-decoration: none;
+            color: black;
+        }
+
+        .my-dropdown-menu li a:hover {
+            background-color: #f1f1f1;
+        }
+
+        .nav-item.dropdown:hover .my-dropdown-menu {
+            display: block;
+        }
+
+        /* HEADER */
+        .header {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        .header h1 {
+            font-size: 38px;
+            font-weight: bold;
+            color: #0d6efd;
+        }
+
+        /* TEXT */
+        .P {
+            text-align: center;
+            font-size: 18px;
+            color: #555;
+            max-width: 850px;
+            margin: 10px auto 30px;
+        }
+
+        /* CARDS */
+        .card {
+            transition: 0.3s;
+            border: none;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .card img {
+            height: 230px;
+            object-fit: contain;
+        }
+
+        /* FOOTER */
+        .main-footer {
+            background: #111;
+            color: white;
+            padding: 50px 20px 20px;
+            margin-top: 60px;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .footer-box {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .footer-box h2,
+        .footer-box h3 {
+            margin-bottom: 15px;
+        }
+
+        .footer-box p {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #ccc;
+        }
+
+        .footer-box ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-box ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-box ul li a {
+            color: #ccc;
+            text-decoration: none;
+        }
+
+        .footer-box ul li a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 15px;
+            border-top: 1px solid #333;
+            color: #aaa;
+            font-size: 13px;
+        }
+
+        /* TOP BUTTON */
+        .Topbtn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: black;
+            color: white;
+            padding: 12px 14px;
+            border-radius: 7px;
+            text-decoration: none;
+        }
+
+        .Topbtn:hover {
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="Top"></div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="Untitled design.png" alt="Logo" height="60" class="me-2">
+                <span>A1 Uniforms</span>
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link">Products</a>
+                        <ul class="my-dropdown-menu">
+                            <li><a href="b.product.html">For Boys</a></li>
+                            <li><a href="G.product.html">For Girls</a></li>
+                            <li><a href="Accessories.html">Accessories</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#about">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#Feedback">Feedback</a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- HEADER -->
+    <div class="header">
+        <h1>UNIFORM ACCESSORIES</h1>
+    </div>
+
+    <div class="P">
+        <p>We provide high quality belts, ties and socks for school uniforms.</p>
+    </div>
+
+    <!-- CARDS -->
+    <div class="container">
+        <div class="row g-4 justify-content-center">
+
+            <!-- CARD 1 -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card h-100 text-center">
+                    <img src="tie.png">
+                    <div class="card-body">
+                        <h5 class="card-title">School Tie</h5>
+                        <p class="card-text">Neat and durable school tie.</p>
+                        <a href="#" class="btn btn-primary">BUY NOW</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card h-100 text-center">
+                    <img src="leather-belt-for-men-black.jpg">
+                    <div class="card-body">
+                        <h5 class="card-title">Belt</h5>
+                        <p class="card-text">Strong adjustable school belt.</p>
+                        <a href="#" class="btn btn-primary">BUY NOW</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card h-100 text-center">
+                    <img src="socks.webp">
+                    <div class="card-body">
+                        <h5 class="card-title">Socks</h5>
+                        <p class="card-text">Comfortable school socks.</p>
+                        <a href="#" class="btn btn-primary">BUY NOW</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-box">
+                <h2>A1 Uniforms</h2>
+                <p>Quality school uniforms and accessories.</p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html #home">Home</a></li>
+                    <li><a href="index.html #about">About</a></li>
+                    <li><a href="#product">Products</a></li>
+                    <li><a href="Accessories.html">Accessories</a></li>
+                    <li><a href="index.html #Feedback">Feedback</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3 -->
+            <div class="footer-box">
+                <h3>Contact Info</h3>
+                <p>📍 Karachi, Pakistan</p>
+                <p>📞 +92 301 23456789</p>
+                <p>📧 info@a1uniforms.com</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 A1 Uniforms</p>
+        </div>
+
+    </footer>
+
+    <a href="#Top" class="Topbtn">↑ Top</a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
